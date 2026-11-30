@@ -3,6 +3,9 @@
 A native Linux port, in Rust, of the modded *Batman: Arkham City GOTY* launcher
 (City Launcher by [Neato](https://neatodev.github.io/CityLauncher/)).
 
+This is an unofficial port of [CityLauncher](https://github.com/neatodev/CityLauncher),
+not made or endorsed by its author. See [License](#license).
+
 ## Install
 
 ```sh
@@ -51,3 +54,15 @@ bmlauncher --game-dir /path/to/game --prefix /path/to/wineprefix
 
 The `assets/` folder was extracted from `BmLauncher.exe` and is needed to build. It is
 excluded from git because it contains third-party and game files.
+
+## License
+
+This project is adapted from [CityLauncher](https://github.com/neatodev/CityLauncher) by
+Neato and is shared under the same license,
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+(CC BY-NC-SA 4.0). The full text is in [LICENSE](LICENSE).
+
+Changes from the original: the launcher was rewritten in Rust for native Linux, based on the
+compiled application. See [Differences from the original](#differences-from-the-original).
+
+The license does not cover the game or its files, which belong to their respective owners.
